@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>19- Login com tentativas</title>
+
+    <script>
+        function verificarLogin(usuario, senha){
+            var usuario_predefinido = 'cursods'
+            var senha_predefinida = '12345'
+
+            if (usuario == usuario_predefinido && senha == senha_predefinida){
+                alert('O login foi realizado com sucesso')
+                return true
+            }
+            
+            alert('Usuário ou senha inválidos')
+            return false
+        }
+
+        qtd = 0
+
+        while(qtd < 3){
+            var usuario = prompt('Insira o seu nome de usuario: ')
+            var senha = prompt('Insira a sua senha: ')
+
+            var retorno = verificarLogin(usuario, senha)
+
+            if (retorno === true) {
+                break
+            }
+
+            qtd += 1
+
+            if(qtd >= 3) {
+                alert("VocÊ foi bloqueado")
+            }
+        }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

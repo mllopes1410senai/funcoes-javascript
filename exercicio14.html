@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>14- Qtd numeros pares</title>
+
+    <script>
+        function encontrarPares(lista){
+            var qtd = 0
+            for (num of lista){
+                if (num %2 == 0){
+                    qtd += 1
+                }
+            }
+            alert('A quantidade de números pares é: ' + qtd)
+        }
+
+        var numeros = [2, 5, 7, 4, 10, 9, 15, 26]
+        encontrarPares(numeros)
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

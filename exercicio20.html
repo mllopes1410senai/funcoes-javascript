@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>20- Compra</title>
+
+    <script>
+        function somarCompra(lista){
+            var total = 0
+            for (valor of lista){
+                total += valor
+            }
+            alert('O valor total da compra é: ' + total)
+            calcularDesconto(total)
+        }
+
+        function calcularDesconto(total){
+            if (total < 100){
+                alert('Compras abaixo de R$100 não possuem desconto')
+            }
+
+            else if (total >=100 && total <200){
+                var desconto = total * 0.1
+                var preco_final = total - desconto
+                alert('O valor do desconto é 10% R$ ' + desconto)
+                alert('O preço final é de R$ ' + preco_final)
+            }
+
+            else if (total >=200){
+                var desconto = total * 0.2
+                var preco_final = total - desconto
+                alert('O valor do desconto é 20%: R$ ' + desconto)
+                alert('O preço final é de R$ ' + preco_final)
+            }
+        }
+
+        var lista = [200, 30, 15, 50, 30]
+        somarCompra(lista)
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

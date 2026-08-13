@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10- Média do aluno</title>
+
+    <script>
+        function calcularMedia(nota1, nota2){
+            var media = (nota1 + nota2)/ 2
+            alert('A média é: ' + media)
+            verificarSituacao(media)
+        }
+
+        function verificarSituacao(media){
+            if(media >= 6){
+                alert('Aluno aprovado')
+            }
+
+            else if(media < 6){
+                alert('Aluno reprovado')
+            }
+        }
+
+        var nota1 = Number(prompt('Insira a primeira nota: '))
+        var nota2 = Number(prompt('Insira a segunda nota: '))
+
+        calcularMedia(nota1, nota2)
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

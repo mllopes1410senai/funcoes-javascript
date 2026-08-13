@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9- Calculadora</title>
+
+    <script>
+        function somar(num1, num2){
+            var soma = num1 + num2
+            alert(soma)
+        }
+
+        function subtrair(num1, num2){
+            var diferenca = num1 - num2
+            alert(diferenca)
+        }
+
+        function multiplicar(num1, num2){
+            var produto = num1 * num2
+            alert(produto)
+        }
+
+        function dividir(num1, num2){
+            var divisao = num1 / num2
+            alert(divisao)
+        }
+
+        var num1 = Number(prompt('Insira o primeiro número: '))
+        var num2 = Number(prompt('Insira o segundo número: '))
+        var operacao = prompt('Escolha a operação (+, -, *, /): ')
+
+        if (operacao == '+'){
+            somar(num1, num2)
+        }
+
+        else if (operacao == '-'){
+            subtrair(num1, num2)
+        }
+
+        else if (operacao == '*'){
+            multiplicar(num1, num2)
+        }
+
+        else if (operacao == '/'){
+            dividir(num1, num2)
+        }
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

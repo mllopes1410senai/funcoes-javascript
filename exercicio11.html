@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>11- Tabuada</title>
+
+    <script>
+        function calcularTabuada(numero){
+            var multiplicar = 1
+            var tabuada = []
+            while (true){
+                if(multiplicar >10){
+                    break
+                }
+                var calculo = numero * multiplicar
+                tabuada.push(calculo)
+                multiplicar += 1
+            }
+            alert(tabuada)
+        }
+
+        var numero = Number(prompt('Insira o número que deseja saber a tabuada (1 ao 10): '))
+        calcularTabuada(numero)
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

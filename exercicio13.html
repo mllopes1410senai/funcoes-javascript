@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>13- Procurando aluno</title>
+
+    <script>
+        function procurarAluno(lista, nome){
+            var contem = lista.includes(nome)
+            if (contem){
+                alert('Aluno encontrado')
+            }
+            else{
+                alert('Aluno não encontrado')
+            }
+        }
+        var alunos = ['Malu', 'Vitoria', 'Odoni', 'Paschoal', 'Jamily']
+        var nome = prompt('Insira o nome de um aluno')
+        procurarAluno(alunos, nome)
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

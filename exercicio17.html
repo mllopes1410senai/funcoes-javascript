@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>17- Alunos aprovados</title>
+
+    <script>
+        function somarAprovados(lista){
+            var qtd = 0
+            for (nota of lista){
+                if (nota >= 6){
+                    qtd += 1
+                }
+            }
+            alert('A quantidade de alunos aprovados é: ' + qtd)
+        }
+
+        var notas = [2, 5, 7, 4, 10, 9, 3, 8]
+        somarAprovados(notas)
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
